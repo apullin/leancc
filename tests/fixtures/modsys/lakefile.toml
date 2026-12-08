@@ -1,0 +1,5 @@
+name = "modsys"
+defaultTargets = ["Mod"]
+
+[[lean_lib]]
+name = "Mod"

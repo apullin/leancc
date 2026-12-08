@@ -1,0 +1,11 @@
+name = "chain"
+defaultTargets = ["Chain"]
+
+[[lean_lib]]
+name = "Chain"
+
+# Not a default target: `Linted` produces a linter warning, which Lean persists (together with the
+# absolute source path) into the .olean, making its artifacts location-specific.
+[[lean_lib]]
+name = "Linted"
+globs = ["Linted.*"]
